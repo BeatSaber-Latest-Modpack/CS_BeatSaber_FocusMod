@@ -129,7 +129,7 @@ namespace FocusMod {
 					return;
 			} catch { }
 
-            var info = beatmapLevel.GetDifficultyBeatmapData(beatmapKey.beatmapCharacteristic, beatmapKey.difficulty);
+            var info = beatmapLevel.GetDifficultyBeatmapData(beatmapKey.gameplayType, beatmapKey.characteristic, beatmapKey.difficulty);
             var njs = BeatmapDifficultyMethods.NoteJumpMovementSpeed(beatmapKey.difficulty, info.noteJumpMovementSpeed, false);
 
             if (njs < PluginConfig.Instance.MinimumNjs)
@@ -186,7 +186,7 @@ namespace FocusMod {
 			if(elementsToHide == null)
 				return;
 
-			var isPaused = audioTimeSyncController.state != AudioTimeSyncController.State.Playing;
+			var isPaused = audioTimeSyncController.state != IAudioTimeSource.State.Playing;
 
 			if(isPaused && isVisible)
 				return;
