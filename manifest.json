@@ -2,9 +2,9 @@
 	"id": "FocusMod",
 	"name": "FocusMod",
 	"author": "Kinsi55",
-	"version": "1.0.6",
+	"version": "1.0.5+modpack.1",
 	"description": "Stops you from looking at your accuracy when you shouldnt",
-	"gameVersion": "1.46.0",
+	"gameVersion": "1.47.0",
 	"dependsOn": {
 		"BSIPA": "^4.3.0",
 		"BeatSaberMarkupLanguage": "^1.12.0",
